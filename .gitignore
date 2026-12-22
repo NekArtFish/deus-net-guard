@@ -1,0 +1,5 @@
+target/
+.idea/
+core/
+custom-lists/
+*.iml
